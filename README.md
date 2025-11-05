@@ -22,9 +22,9 @@
 ---
 
 ## Deployment
-Github --> ![Weather Forecast Card Github Code](https://github.com/pradeepkarunya/weather-forecast)
-Netlify --> ![React Weather Forecast Card Netlify](https://weather-info-based-on-location.netlify.app/)
-AWS --> ![React Weather Forecast Card AWS](http://weather-info-details.s3-website-us-east-1.amazonaws.com/)
+- Github --> ![Weather Forecast Card Github Code](https://github.com/pradeepkarunya/weather-forecast)
+- Netlify --> ![React Weather Forecast Card Netlify](https://weather-info-based-on-location.netlify.app/)
+- AWS --> ![React Weather Forecast Card AWS](http://weather-info-details.s3-website-us-east-1.amazonaws.com/)
 
 ## 🏗️ Architectural Expertise
 
@@ -41,7 +41,7 @@ AWS --> ![React Weather Forecast Card AWS](http://weather-info-details.s3-websit
 | Project | Stack | Highlights |
 |--------|-------|------------|
 | **Excel Layout Add-in** | React, Redux, Office.js | Handles Excel events, message-driven UI, Redux state sync |
-| **React Training Portal** | React, Redux, Styled Components | Used for hands-on training sessions with self-evaluation |
+| **React MFE** | MFE, React, Redux Saga, Styled Components, I18N, Typescript, JEST | Worked & Maintained the Full fledge MFE based Desktop Application with Event Based and API based Approach |
 
 ---
 
