@@ -5,9 +5,9 @@
 
 ## 💼 Professional Summary
 
-- 🧑‍💻 11+ years of experience in **Frontend Development** with Full Stack exposure  
+- 🧑‍💻 13 years of experience in **Frontend Development** with Full Stack exposure  
 - 🚀 Leading cross-functional teams as a **Delivery Module Lead** @ Mphasis (Client: HP)  
-- 🎓 Passionate **Corporate Trainer** in React, Redux, and modern architecture  
+- 🎓 Passionate in handling the state management in React, Redux (Thunk & Saga)  
 - 🧠 Strong in **design patterns, event-driven architecture, and enterprise app development**  
 - 💬 Excellent communicator and observer with strong documentation practices  
 
@@ -19,8 +19,12 @@
 ![React](https://fakecartshoponline.netlify.app/)
 ![JavaScript](https://romantic-brattain-5d6fc5.netlify.app/)
 ![React+Javascript+SVG](https://showcase-pradeepkumar-works.netlify.app/)
-
 ---
+
+## Deployment
+Github --> ![Weather Forecast Card Github Code](https://github.com/pradeepkarunya/weather-forecast)
+Netlify --> ![React Weather Forecast Card Netlify](https://weather-info-based-on-location.netlify.app/)
+AWS --> ![React Weather Forecast Card AWS](http://weather-info-details.s3-website-us-east-1.amazonaws.com/)
 
 ## 🏗️ Architectural Expertise
 
@@ -29,7 +33,6 @@
 - ✅ Redux middleware patterns (Saga, Thunk)  
 - ✅ Reusable component library with performance tuning  
 - ✅ DevOps integration with GitHub Actions, Docker, Azure Pipelines  
-- ✅ Modular monorepo setup using Nx and TurboRepo  
 
 ---
 
