@@ -5,7 +5,7 @@
 
 ## 💼 Professional Summary
 
-- 🧑‍💻 13 years of experience in **Frontend Development** with Full Stack exposure  
+- 🧑‍💻 12 years of experience in **Frontend Development** with Full Stack exposure  
 - 🚀 Leading cross-functional teams as a **Delivery Module Lead** @ Mphasis (Client: HP)  
 - 🎓 Passionate in handling the state management in React, Redux (Thunk & Saga)  
 - 🧠 Strong in **design patterns, event-driven architecture, and enterprise app development**  
