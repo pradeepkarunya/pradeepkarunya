@@ -147,7 +147,7 @@
 ## 📢 Let's Connect
 
 - 🔗 [LinkedIn](https://linkedin.com/in/pradeepkumarvnb/)
-- 💼 [GitHub](https://github.com/pradeepkumar_s)
+- 💼 [GitHub](https://github.com/pradeepkarunya)
 - 📧 [Email](mailto:pradeepkarunya@email.com)
 - 🌐 [Portfolio](https://app.resumekraft.com/digital-profile/-O9KbJIj702SQlbF-4JT)
 
