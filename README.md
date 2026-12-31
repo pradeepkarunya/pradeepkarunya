@@ -127,6 +127,8 @@
 | **HP Print AI** | React, TypeScript, AI Integration | Enterprise AI-powered application development and frontend integration. |
 | **Excel Layout Add-in** | React, Redux, Office.js | Handles Excel events, message-driven UI and Redux state synchronization. |
 | **React MFE** | MFE, React, Redux Saga, Styled Components, I18N, TypeScript, Jest | Worked on and maintained a full-fledged MFE-based desktop application with event-based and API-based communication. |
+|  **Document Extraction (AONE)** | React, Typescript, AI Integration | AI Prompt Generation: Developed frontend workflows for AI-powered prompt generation. Prompt Editing & Updating: Implemented interfaces to modify, refine and update generated prompts. Schema Generation: Developed AI-assisted schema creation and configuration workflows. Document Extraction: Worked on Generative AI-powered document extraction workflows. Extraction Review: Developed interfaces to review, validate and manage extracted information. PDF Integration: Integrated PDF preview and document interaction capabilities, including extracted field highlighting and synchronization. AI Backend Integration: Connected frontend workflows with backend AI services and APIs. Enterprise AI UX: Developed reusable, interactive React components for AI-assisted document processing and structured data extraction.
+|
 
 ---
 
